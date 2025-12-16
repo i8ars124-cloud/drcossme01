@@ -1,0 +1,437 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+
+    <!--ビューポート-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>PRODUCT</title>
+    <link href="../css/reset.css" rel="stylesheet">
+    <link href="../css/akane.css" rel="stylesheet"> 
+    <link href="../css/header.css" rel="stylesheet">
+
+      <!--******文字設定********************************-->
+
+    <!--Poppins -->
+    <link rel="stylesheet" href="https://use.typekit.net/sds1obi.css">
+    
+    <!--************************************************-->
+
+    <!--jQuery本体-->
+    <script src="../js/jquery-1.11.2.min.js"></script>
+
+    <!--ready関数-->
+        <script>
+        $(function () {
+
+        });
+    </script>
+     <script>
+    $(window).scroll(function (){
+	$('.fadein').each(function(){
+		var elemPos = $(this).offset().top,
+		scroll = $(window).scrollTop(),
+		windowHeight = $(window).height();
+
+			if (scroll > elemPos - windowHeight + 150){
+				$(this).addClass('scrollin');
+			}
+	});
+});
+</script>
+<script>
+$(function () {
+  $(".sp-menu-btn_01").click(function () {
+    $(this).toggleClass("active");
+
+    if ($(this).hasClass("active")) {
+      $(".header__navi_01").addClass("active");
+    } else {
+      $(".header__navi_01").removeClass("active");
+    }
+  });
+});
+
+//メニュー内を閉じておく
+$(function () {
+  $(".header__navi_01 a[href]").click(function () {
+    $(".header__navi_01").removeClass("active");
+    $(".sp-menu-btn_01").removeClass("active");
+  });
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  });
+  document.querySelectorAll('.slide-in-left, .slide-in-right, .slide-in-up, .slide-in-down, .slide-in-diagonal, .slide-in-delayed').forEach(el => observer.observe(el));
+});
+</script>
+
+</head>
+
+<body>
+    <div id="wrapper">
+        <!-- header -->
+        <header>
+            <!--ハンバーガーメニュー（500未満-->
+                    <div class="header-container_01">
+                    <nav class="header__navi_01">
+                        <ul>
+                        <li><a href="../index.html">TOP</a></li>
+                        <li><a href="../about/index.html">ABOUT</a></li>
+                        <li><a href="../product/index.html">PRODUCT</a></li>
+                        <li><a href="../topic/index.html">TOPIC</a></li>
+                        <li><a href="../store/index.html">STORE</a></li>
+                        </ul>
+                    </nav>
+                    <!-- メニューボタン -->
+                    <button class="sp-menu-btn_01">
+                        <span class="line"></span>
+                        <span class="line"></span>
+                        <span class="line"></span>
+                    </button>
+                    </div>
+            <!-- グローバルナビ -->
+                    <div class="top_gn">
+                        <a href="../index.html">
+                            <div class="top_button">
+                                <h2 class="top_gn_h2"> <img src="../img/rogo.png" width="70" height="70"></h2>
+                            </div>
+                        </a>
+                        <a href="../about/index.html">
+                            <div class="top_button">
+                                <h2 class="top_gn_h2">ABOUT</h2>
+                            </div>
+                        </a>
+                        <a href="../product/index.html">
+                            <div class="top_button">
+                                <h2 class="top_gn_h2">PRODUCT</h2>
+                            </div>
+                        </a>
+                        <a href="../topic/index.html">
+                            <div class="top_button">
+                                <h2 class="top_gn_h2">TOPIC</h2>
+                            </div>
+                        </a>
+                        <a href="../store/index.html">
+                            <div class="top_button">
+                                <h2 class="top_gn_h2">STORE</h2>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="pp_top_img">
+                        <img src="../img/product_top.png">
+                        <div class="dasc_top_img_text">
+                            <h1>PRODUCT</h1>
+                        </div>
+                    </div>
+           
+        </header>
+
+        <!-- main -->
+        <main>
+
+            <!-- 左右の余白 -->
+            <div class="w-1440">
+                <div class="left-right-yohaku">
+                    <div class="slide-in-left">
+                    <section class="top_line">
+                        <div class="top_line1">               
+                            <p>PRODUCT</p> 
+                        </div>
+                    </section>
+                    </div>
+                        <section class="topic">
+                            <div class="product_top_box">
+                                <div class="fadein fadein-bottom">
+                                <div class="about_box">
+                                    <div class="about_img">
+                                        <img src="../img/product_calmact_img.png" width="630" height="380" alt="日焼け止め">
+                                    </div>
+                                    <div class="about_text">
+                                        <img src="../img/product_calmact.png">
+                                        <div class="product_calmact_img_t">
+                                            <h3 class="blue p">敏感肌でも使えるレチノール</h3>
+                                        </div>
+                                    </div> 
+                                </div>
+                                <div class="">
+                                    <p>攻めのケアをしたいけれど、刺激が心配...。そんなデリケートな肌の方の声を活かし、私たちは肌に負担をかけにくいとされる
+                                    **レチノール誘導体*（整肌成分）を配合したアイテムをご用意しました。肌のキメを整え、乾燥によるくすみをケアし、ハリとツヤを与えます。</p>
+                                </div>
+                                </div>
+                            </div>    
+                            <div class="product_top_box">
+                                <div class="fadein fadein-bottom">
+                                <div class="about_box">
+                                    <div class="about_img">
+                                        <img src="../img/product_focusc_img.png" width="630" height="380" alt="日焼け止め">
+                                    </div>
+                                    <div class="about_text">
+                                        <img src="../img/product_focusc.png">
+                                        <div class="product_calmact_img_t">
+                                            <h3 class="green p">ニキビを防ぎ、肌を整えるCICA</h3>
+                                        </div>
+                                    </div> 
+                                </div>
+                                <div class="">
+                                    <p>また、肌荒れを防ぎたい方のために、**CICA成分**（ツボクサエキスなど：整肌成分）**を配合したラインもございます。
+                                        肌を穏やかに整え、うるおいのある健やかな状態をサポートします。</p>
+                                </div>
+                                </div>
+                            </div>    
+                            <div class="product_top_box">
+                                <div class="fadein fadein-bottom">
+                                <div class="about_box">
+                                    <div class="about_img">
+                                        <img src="../img/product_deephydra_img.png" width="630" height="380" alt="日焼け止め">
+                                    </div>
+                                    <div class="about_text">
+                                        <img src="../img/product_deephydra.png">
+                                        <div class="product_calmact_img_t">
+                                            <h3 class="pink p">乾燥小じわにコラーゲン</h3>
+                                        </div>
+                                    </div> 
+                                </div>
+                                <div class="product_box">
+                                    <p>乾燥による小じわを目立たなくしたい***方へは、たっぷりの**コラーゲン***（保湿成分）を配合したアイテム。
+                                        みずみずしい潤いで肌を満たし、乾燥による小じわを目立たなくする**（効能評価試験済の場合）*処方で、弾むような肌へと導きます。</p>
+                                    <p class="item_text2">（*レチノール誘導体は、製品に配合されている成分の表示名に合わせて修正してください。）<br> 
+                                    （**CICA成分は、ツボクサエキスなど、具体的な成分の表示名に修正してください。）<br>
+                                    （***コラーゲンは加水分解コラーゲンなど、具体的な成分の表示名に修正してください。）<br>
+                                    （「乾燥による小じわを目立たなくする」という表現は、医薬部外品または効能評価試験をクリアした化粧品の場合にのみ使用可能です。<br> 
+                                    そうでない場合は、「潤いで満たし、ハリのある肌へ」などの表現に留めてください。）</p>
+                                </div>
+                                </div>
+                            </div>    
+                            
+                            <div class="product_box_s">
+                                <div class="fadein fadein-bottom">
+                                <h2>商品一覧</h2>
+                                </div>
+                            </div>
+                            
+                            <div class="product_c_box">
+                                <div class="fadein fadein-bottom">
+                                <div class="product_item">
+                                    <div class="product_item_box">
+                                        <div class="product_item_img">
+                                            <a href="../item/index.html"><img src="../img/product_c_senngann.png" width="150" height="200" alt="洗顔">
+                                            </a>
+                                        </div>
+                                        <div class="product_item_text">
+                                            <p>カームアクト<br>ジェントルフォーミング<br>クレンザー<br>30ml/￥3,500-</p>
+                                        </div>
+                                    </div>
+                                     <div class="product_item_box">
+                                        <div class="product_item_img">
+                                            <a href="../item/index.html"><img src="../img/product_c_toner.png"  width="150" height="200" alt="化粧水">
+                                            </a>
+                                        </div>
+                                        <div class="product_item_text">
+                                            <p>カームアクト<br>ウルトラハイドレーティング<br>ローション<br>30ml/￥5,500-</p>
+                                        </div>
+                                    </div>
+                                     <div class="product_item_box">
+                                        <div class="product_item_img">
+                                             <a href="../item/index.html"><img src="../img/product_c_biyoueki.png"  width="150" height="200" alt="美容液">
+                                             </a>
+                                        </div>
+                                        <div class="product_item_text" id="c_c_item">
+                                            <p>カームアクト<br>リバイタライジング<br>セラム<br>30ml/￥7,200-</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                 <div class="product_item_s">
+                                    <div class="product_item_box">
+                                        <div class="product_item_img">
+                                             <a href="../item/index.html"><img src="../img/product_c_cream.png"  width="150" height="200" alt="美容液">
+                                             </a>
+                                        </div>
+                                        <div class="product_item_text">
+                                            <p>カームアクト<br>センシティブスキンバリア<br>クリーム<br>50ｇ/￥6,500-</p>
+                                        </div>
+                                    </div>
+                                    <div class="product_item_box">
+                                        <div class="product_item_img">
+                                             <a href="../item/index.html"><img src="../img/product_c_suncream.png"  width="150" height="200" alt="美容液">
+                                             </a>
+                                        </div>
+                                        <div class="product_item_text">
+                                            <p>カームアクト<br>デイリープロテクティブ<br>サンクリーン<br>30ｇ/￥3,500-</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                </div>
+                            </div>
+                            <div class="product_f_box">
+                                <div class="fadein fadein-bottom">
+                                <div class="product_item">
+                                    <div class="product_item_box">
+                                        <div class="product_item_img">
+                                            <a href="../item/index.html"><img src="../img/product_f_senngann .png" width="150" height="200" alt="洗顔">
+                                            </a>
+                                        </div>
+                                        <div class="product_item_text" id="f_c_item">
+                                            <p>フォースシー<br>ジェントルフォーミング<br>クレンザー<br>30ml/￥3,500-</p>
+                                        </div>
+                                    </div>
+                                     <div class="product_item_box">
+                                        <div class="product_item_img">
+                                            <a href="../item/index.html"><img src="../img/product_f_toner.png"  width="150" height="200" alt="化粧水">
+                                            </a>
+                                        </div>
+                                        <div class="product_item_text">
+                                            <p>フォースシー<br>ウルトラハイドレーティング<br>ローション<br>30ml/￥5,500-</p>
+                                        </div>
+                                    </div>
+                                     <div class="product_item_box">
+                                        <div class="product_item_img">
+                                            <a href="../item/index.html"><img src="../img/product_f_ biyoueki.png"  width="150" height="200" alt="美容液">
+                                            </a>
+                                        </div>
+                                        <div class="product_item_text">
+                                            <p>フォースシー<br>リバイタライジング<br>セラム<br>30ml/￥7,200-</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                 <div class="product_item_s">
+                                    <div class="product_item_box">
+                                        <div class="product_item_img">
+                                            <a href="../item/index.html"><img src="../img/product_f_cream.png"  width="150" height="200" alt="美容液">
+                                            </a>
+                                        </div>
+                                        <div class="product_item_text">
+                                            <p>フォースシー<br>センシティブスキンバリア<br>クリーム<br>50ｇ/￥6,500-</p>
+                                        </div>
+                                    </div>
+                                    <div class="product_item_box">
+                                        <div class="product_item_img">
+                                            <a href="../item/index.html"><img src="../img/product_f_suncream.png"  width="150" height="200" alt="美容液">
+                                            </a>
+                                        </div>
+                                        <div class="product_item_text">
+                                            <p>フォースシー<br>デイリープロテクティブ<br>サンクリーン<br>30ｇ/￥3,500-</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                </div>
+                            </div>
+                                
+                            <div class="product_d_box">
+                                <div class="fadein fadein-bottom">
+                                <div class="product_item">
+                                    <div class="product_item_box">
+                                        <div class="product_item_img">
+                                            <a href="../item/index.html"><img src="../img/product_d_senngann.png" width="150" height="200" alt="洗顔">
+                                            </a>
+                                        </div>
+                                        <div class="product_item_text">
+                                            <p>ディープハイドラ<br>ジェントルフォーミング<br>クレンザー<br>30ml/￥3,500-</p>
+                                        </div>
+                                    </div>
+                                     <div class="product_item_box">
+                                        <div class="product_item_img">
+                                            <a href="../item/index.html"><img src="../img/product_d_toner.png"  width="150" height="200" alt="化粧水">
+                                            </a>
+                                        </div>
+                                        <div class="product_item_text">
+                                            <p>ディープハイドラ<br>ウルトラハイドレーティング<br>ローション<br>30ml/￥5,500-</p>
+                                        </div>
+                                    </div>
+                                     <div class="product_item_box">
+                                        <div class="product_item_img">
+                                            <a href="../item/index.html"><img src="../img/product_d_biyoueki.png"  width="150" height="200" alt="美容液">
+                                            </a>
+                                        </div>
+                                        <div class="product_item_text">
+                                            <p>ディープハイドラ<br>リバイタライジング<br>セラム<br>30ml/￥7,200-</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                 <div class="product_item_s">
+                                    <div class="product_item_box">
+                                        <div class="product_item_img">
+                                             <a href="../item/index.html"><img src="../img/product_d_cream.png"  width="150" height="200" alt="美容液">
+                                            </a>
+                                        </div>
+                                        <div class="product_item_text" id="d_c_item">
+                                            <p>ディープハイドラ<br>センシティブスキンバリア<br>クリーム<br>50ｇ/￥6,500-</p>
+                                        </div>
+                                    </div>
+                                    <div class="product_item_box">
+                                        <div class="product_item_img">
+                                            <a href="../item/index.html"><img src="../img/product_d_suncream.png"  width="150" height="200" alt="美容液">
+                                            </a>
+                                        </div>
+                                        <div class="product_item_text">
+                                            <p>ディープハイドラ<br>デイリープロテクティブ<br>サンクリーン<br>30ｇ/￥3,500-</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                </div>
+                            </div>
+                           
+                        </section>
+                </div>
+            </div>
+        </main>
+
+       <!--footer-->
+        <section class="top_footer">
+            <div class="top_footer_box">
+                <div class="top_footer_rogo"><img src="../img/rogo.png"  width="400" height="190" alt="ロゴ" >
+                </div>
+            </div>
+            <div class="top_footer_box">
+                <div class="top_footer_text"><a href="../about/index.html">
+                    ・ABOUT
+                </a></div>
+                <div class="top_footer_text"><a href="../item/index.html">
+                    ・ITEM
+                </a></div>
+                <div class="top_footer_text"><a href="../topic/index.html">
+                    ・TOPIC
+                </a></div>
+                <div class="top_footer_text"><a href="../store/index.html">
+                    ・STORE
+                </a></div>
+            </div>
+            <div class="top_footer_box s">
+                <div class="top_footer_text"><a href="../information/index.html">
+                    ・INFORMATION
+                </a></div>
+                <div class="top_footer_text"><a href="../privacy-policy/index.html">
+                    ・PRIVACYPOLICY
+                </a></div>
+                <div class="top_footer_text"><a href="../dasc/index.html">
+                    ・LEGALNOTICE
+                </a></div>
+            </div>
+            <div class="top_footer_box t">
+                <div class="top_footer_text"><a href="">
+                     <img src="../img/Instagram.png" class="topaboutimg" width="42" height="42" alt="インスタグラム">
+                </a></div>
+                <div class="top_footer_text"><a href="">
+                     <img src="../img/youtube-White.png" class="topaboutimg" width="42" height="42" alt="YouTube">
+                </a></div>
+            </div>
+        </section>
+         <div class="copyright-area"> 
+             <p>©︎2025takaya</p>
+        </div>
+
+</body>
+
+</html>

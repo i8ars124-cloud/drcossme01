@@ -1,0 +1,232 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+
+    <!--ビューポート-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>STORE</title>
+    <link href="../css/reset.css" rel="stylesheet">
+    <link href="../css/akane.css" rel="stylesheet"> 
+    <link href="../css/header.css" rel="stylesheet">
+
+      <!--******文字設定********************************-->
+
+    <!--Poppins -->
+    <link rel="stylesheet" href="https://use.typekit.net/sds1obi.css">
+    
+    <!--************************************************-->
+
+    <!--jQuery本体-->
+    <script src="../js/jquery-1.11.2.min.js"></script>
+
+    <!--ready関数-->
+    <script>
+        $(function () {
+
+        });
+    </script>
+    <script>
+    $(window).scroll(function (){
+	$('.fadein').each(function(){
+		var elemPos = $(this).offset().top,
+		scroll = $(window).scrollTop(),
+		windowHeight = $(window).height();
+
+			if (scroll > elemPos - windowHeight + 150){
+				$(this).addClass('scrollin');
+			}
+	});
+});
+</script>
+<script>
+$(function () {
+  $(".sp-menu-btn_01").click(function () {
+    $(this).toggleClass("active");
+
+    if ($(this).hasClass("active")) {
+      $(".header__navi_01").addClass("active");
+    } else {
+      $(".header__navi_01").removeClass("active");
+    }
+  });
+});
+
+//メニュー内を閉じておく
+$(function () {
+  $(".header__navi_01 a[href]").click(function () {
+    $(".header__navi_01").removeClass("active");
+    $(".sp-menu-btn_01").removeClass("active");
+  });
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  });
+  document.querySelectorAll('.slide-in-left, .slide-in-right, .slide-in-up, .slide-in-down, .slide-in-diagonal, .slide-in-delayed').forEach(el => observer.observe(el));
+});
+</script>
+
+
+</head>
+
+<body>
+    <div id="wrapper">
+        <!-- header -->
+        <header>
+            <!--ハンバーガーメニュー（500未満-->
+                    <div class="header-container_01">
+                    <nav class="header__navi_01">
+                        <ul>
+                        <li><a href="../index.html">TOP</a></li>
+                        <li><a href="../about/index.html">ABOUT</a></li>
+                        <li><a href="../product/index.html">PRODUCT</a></li>
+                        <li><a href="../topic/index.html">TOPIC</a></li>
+                        <li><a href="../store/index.html">STORE</a></li>
+                        </ul>
+                    </nav>
+                    <!-- メニューボタン -->
+                    <button class="sp-menu-btn_01">
+                        <span class="line"></span>
+                        <span class="line"></span>
+                        <span class="line"></span>
+                    </button>
+                    </div>
+             <!-- グローバルナビ -->
+                    <div class="top_gn">
+                        <a href="../index.html">
+                            <div class="top_button">
+                                <h2 class="top_gn_h2"> <img src="../img/rogo.png" width="70" height="70"></h2>
+                            </div>
+                        </a>
+                        <a href="../about/index.html">
+                            <div class="top_button">
+                                <h2 class="top_gn_h2">ABOUT</h2>
+                            </div>
+                        </a>
+                        <a href="../product/index.html">
+                            <div class="top_button">
+                                <h2 class="top_gn_h2">PRODUCT</h2>
+                            </div>
+                        </a>
+                        <a href="../topic/index.html">
+                            <div class="top_button">
+                                <h2 class="top_gn_h2">TOPIC</h2>
+                            </div>
+                        </a>
+                        <a href="../store/index.html">
+                            <div class="top_button">
+                                <h2 class="top_gn_h2">STORE</h2>
+                            </div>
+                        </a>
+                    </div>
+                <div class="pp_top_img">
+                    <img src="../img/store_top.png">
+                    <div class="dasc_top_img_text">
+                        <h1>STORE</h1>
+                     </div>
+                </div>
+            
+        </header>
+
+        <!-- main -->
+        <main>
+
+            <!-- 左右の余白 -->
+            <div class="w-1440">
+                <div class="left-right-yohaku">
+                    <div class="slide-in-left">
+                    <section class="top_line">
+                        <div class="top_line1">               
+                            <p>STORE</p> 
+                        </div>
+                    </section>
+                    </div>
+                        <section class="store">
+                            <div class="topic_box">
+                                <div class="fadein fadein-bottom">
+                                <div class="store_img">
+                                    <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d3241.310587057114!2d139.70364088466718!3d35.669353701919114!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1z5p2x5Lqs6YO95riL6LC35Yy656We5a6u5YmNOOS4geebrjjnlao45Y-3!5e0!3m2!1sja!2sjp!4v1765252214211!5m2!1sja!2sjp" width="1000" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                </div>
+                                </div> 
+                            </div>
+                          
+                            <div class="fadein fadein-bottom">
+                            <div class="store_box">
+                                <div class="topic_img">
+                                    <img src="../img/store_img.png" width="560" height="340" alt="クリニック">
+                                </div>
+                                <div class="store_text">
+                                    <h3>住所</h3>
+                                    <p>東京都渋谷区神宮前8丁目8番8号<br>レッドチルドレンビル1階</p>
+                                    <p>表参道駅北口改札より徒歩5分</p>
+                                    <h3>TEL</h3>
+                                    <p>0120-888-888</p>
+                                </div>  
+                            </div>
+                            </div>
+                            
+                        </section>
+                    
+                </div>
+            </div>
+        </main>
+
+       <!--footer-->
+        <section class="top_footer">
+            <div class="top_footer_box">
+                <div class="top_footer_rogo"><img src="../img/rogo.png"  width="400" height="190" alt="ロゴ" >
+                </div>
+            </div>
+            <div class="top_footer_box">
+                <div class="top_footer_text"><a href="../about/index.html">
+                    ・ABOUT
+                </a></div>
+                <div class="top_footer_text"><a href="../item/index.html">
+                    ・ITEM
+                </a></div>
+                <div class="top_footer_text"><a href="../topic/index.html">
+                    ・TOPIC
+                </a></div>
+                <div class="top_footer_text"><a href="../store/index.html">
+                    ・STORE
+                </a></div>
+            </div>
+            <div class="top_footer_box s">
+                <div class="top_footer_text"><a href="../information/index.html">
+                    ・INFORMATION
+                </a></div>
+                <div class="top_footer_text"><a href="../privacy-policy/index.html">
+                    ・PRIVACYPOLICY
+                </a></div>
+                <div class="top_footer_text"><a href="../dasc/index.html">
+                    ・LEGALNOTICE
+                </a></div>
+            </div>
+            <div class="top_footer_box t">
+                <div class="top_footer_text"><a href="">
+                     <img src="../img/Instagram.png" class="topaboutimg" width="42" height="42" alt="インスタグラム">
+                </a></div>
+                <div class="top_footer_text"><a href="">
+                     <img src="../img/youtube-White.png" class="topaboutimg" width="42" height="42" alt="YouTube">
+                </a></div>
+            </div>
+        </section>
+         <div class="copyright-area"> 
+             <p>©︎2025takaya</p>
+        </div>
+
+</body>
+
+</html>

@@ -1,0 +1,284 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+
+    <!--ビューポート-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>ITEM</title>
+    <link href="../css/reset.css" rel="stylesheet">
+    <link href="../css/akane.css" rel="stylesheet"> 
+    <link href="../css/header.css" rel="stylesheet">
+
+      <!--******文字設定********************************-->
+
+    <!--Poppins -->
+    <link rel="stylesheet" href="https://use.typekit.net/sds1obi.css">
+    
+    <!--************************************************-->
+
+    <!--jQuery本体-->
+    <script src="../js/jquery-1.11.2.min.js"></script>
+
+    <!--ready関数-->
+    <script>
+        $(function () {const minusBtn = document.querySelector('.minus');
+const plusBtn = document.querySelector('.plus');
+const quantityInput = document.querySelector('.quantity-input');
+
+minusBtn.addEventListener('click', () => {
+    let currentValue = parseInt(quantityInput.value);
+    if (currentValue > parseInt(quantityInput.min)) { // 最小値以上の場合のみ減らす
+        quantityInput.value = currentValue - 1;
+    }
+});
+
+plusBtn.addEventListener('click', () => {
+    let currentValue = parseInt(quantityInput.value);
+    if (currentValue < parseInt(quantityInput.max)) { // 最大値以下の場合のみ増やす
+        quantityInput.value = currentValue + 1;
+    }
+});
+
+        });
+    </script>
+ <script>
+    $(window).scroll(function (){
+	$('.fadein').each(function(){
+		var elemPos = $(this).offset().top,
+		scroll = $(window).scrollTop(),
+		windowHeight = $(window).height();
+
+			if (scroll > elemPos - windowHeight + 150){
+				$(this).addClass('scrollin');
+			}
+	});
+});
+</script>
+<script>
+$(function () {
+  $(".sp-menu-btn_01").click(function () {
+    $(this).toggleClass("active");
+
+    if ($(this).hasClass("active")) {
+      $(".header__navi_01").addClass("active");
+    } else {
+      $(".header__navi_01").removeClass("active");
+    }
+  });
+});
+
+//メニュー内を閉じておく
+$(function () {
+  $(".header__navi_01 a[href]").click(function () {
+    $(".header__navi_01").removeClass("active");
+    $(".sp-menu-btn_01").removeClass("active");
+  });
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  });
+  document.querySelectorAll('.slide-in-left, .slide-in-right, .slide-in-up, .slide-in-down, .slide-in-diagonal, .slide-in-delayed').forEach(el => observer.observe(el));
+});
+</script>
+
+</head>
+
+<body>
+    <div id="wrapper">
+        <!-- header -->
+        <header>
+            <!--ハンバーガーメニュー（500未満-->
+                    <div class="header-container_01">
+                    <nav class="header__navi_01">
+                        <ul>
+                        <li><a href="../index.html">TOP</a></li>
+                        <li><a href="../about/index.html">ABOUT</a></li>
+                        <li><a href="../product/index.html">PRODUCT</a></li>
+                        <li><a href="../topic/index.html">TOPIC</a></li>
+                        <li><a href="../store/index.html">STORE</a></li>
+                        </ul>
+                    </nav>
+                    <!-- メニューボタン -->
+                    <button class="sp-menu-btn_01">
+                        <span class="line"></span>
+                        <span class="line"></span>
+                        <span class="line"></span>
+                    </button>
+                    </div>
+             <!-- グローバルナビ -->
+                    <div class="top_gn">
+                       <a href="../index.html">
+                            <div class="top_button">
+                                <h2 class="top_gn_h2"> <img src="../img/rogo.png" width="70" height="70"></h2>
+                            </div>
+                        </a>
+                        <a href="../about/index.html">
+                            <div class="top_button">
+                                <h2 class="top_gn_h2">ABOUT</h2>
+                            </div>
+                        </a>
+                        <a href="../product/index.html">
+                            <div class="top_button">
+                                <h2 class="top_gn_h2">PRODUCT</h2>
+                            </div>
+                        </a>
+                        <a href="../topic/index.html">
+                            <div class="top_button">
+                                <h2 class="top_gn_h2">TOPIC</h2>
+                            </div>
+                        </a>
+                        <a href="../store/index.html">
+                            <div class="top_button">
+                                <h2 class="top_gn_h2">STORE</h2>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="pp_top_img">
+                        <img src="../img/item_top.png">
+                        <div class="dasc_top_img_text">
+                            <h1>ITEM</h1>
+                        </div>
+                    </div>
+            
+        </header>
+
+        <!-- main -->
+        <main>
+
+            <!-- 左右の余白 -->
+            <div class="w-1440">
+                <div class="left-right-yohaku">
+                    <div class="slide-in-left">
+                    <section class="top_line">
+                        <div class="top_line1">               
+                            <p>ITEM</p> 
+                        </div>
+                    </section>
+                    </div>
+                        <section class="store">
+                            <div class="fadein fadein-bottom">
+                            <div class="item_box">
+                               <div class="item_img">
+                                    <img src="../img/item_main.png" width="200" height="550" alt="日焼け止め">
+                                </div>
+                                <div class="item_text">
+                                    <h3>カームアクト</h3>
+                                    <h3>リバイタライジングセラム</h3>
+                                    <p class="item_text1">攻めの満足感と、肌への優しさ。<br>デリケートな肌に贈る、先進の集中セラム。</p>
+                                    <p> 攻めのエイジングケア¹に興味はあるけれど、肌への刺激が心配...。どのエイジングケアが合うか、分からない...。<br>
+                                        そんなデリケートな肌の方の声を活かし、私たちは肌に負担をかけにくいとされる**レチノール誘導体²（整肌成分）を配合した美容液をご用意しました。<br>
+                                        カームアクトラインのリバイタライジングセラムは、デリケートな肌にも穏やかに寄り添いながら、以下のような肌の健やかさをサポートします。<br>
+                                        キメを整え 肌の角質層に浸透し、乱れがちなキメをふっくらと整えます。<br>
+                                        あなたの肌が持つ本来の美しさを引き出し、自信に満ちた輝きを与えます。
+                                    </p>
+                                    <p class="item_text2">*¹ 年齢に応じたお手入れのこと。<br>
+                                        *² レチノールパルミチン酸エステルなど、レチノール誘導体を指します。<br>
+                                        *³ うるおいを与えることによる。
+                                    </p>
+                                    <p class="item_price">30ml/￥7,200-</p>
+                                    <div class="item_buy_box">
+                                        <div class="quantity-control">
+                                            <button class="quantity-btn minus" type="button">-</button>
+                                            <input type="text" class="quantity-input" value="1" min="1" max="10">
+                                            <button class="quantity-btn plus" type="button">+</button>
+                                        </div> 
+                                        <div class="item_img_cart">
+                                                <a href="#"><img src="../img/item_cart.png" width="35" height="35" alt="カート"  ></a>
+                                        </div>
+                                    </div>
+                                </div> 
+                                </div>
+                            </div>
+                            <div class="item_box2">
+                                <div class="fadein fadein-bottom">
+                                <div class="item_box2_text">
+                                    <p>こちらの商品を購入した方は、下記の商品もおすすめです。</p>
+                                </div>
+                                <div class="item_box2_item">
+                                    <div class="item_box2_item_img">
+                                        <img src="../img/item_toner.png" height="180" width="145" alt="化粧水">
+                                        <div class="item_box2_item_img_cart">
+                                            <a href="#"><p>カートに入れる</p></a>
+                                        </div>
+                                    </div>
+                                    <div class="item_box2_item_img">
+                                        <img src="../img/item_cream.png" height="180" width="145" alt="クリーム">
+                                        <div class="item_box2_item_img_cart">
+                                              <a href="#"><p>カートに入れる</p></a>
+                                        </div>
+                                    </div>
+                                    <div class="item_box2_item_img">
+                                        <img src="../img/item_senngann.png" height="180" width="145" alt="洗顔">
+                                        <div class="item_box2_item_img_cart">
+                                              <a href="#"><p>カートに入れる</p></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                </div>
+                            </div>  
+                        </section>
+                    
+                </div>
+            </div>
+        </main>
+
+       <!--footer-->
+        <section class="top_footer">
+            <div class="top_footer_box">
+                <div class="top_footer_rogo"><img src="../img/rogo.png"  width="400" height="190" alt="ロゴ" >
+                </div>
+            </div>
+            <div class="top_footer_box">
+                <div class="top_footer_text"><a href="../about/index.html">
+                    ・ABOUT
+                </a></div>
+                <div class="top_footer_text"><a href="../item/index.html">
+                    ・ITEM
+                </a></div>
+                <div class="top_footer_text"><a href="../topic/index.html">
+                    ・TOPIC
+                </a></div>
+                <div class="top_footer_text"><a href="../store/index.html">
+                    ・STORE
+                </a></div>
+            </div>
+            <div class="top_footer_box s">
+                <div class="top_footer_text"><a href="../information/index.html">
+                    ・INFORMATION
+                </a></div>
+                <div class="top_footer_text"><a href="../privacy-policy/index.html">
+                    ・PRIVACYPOLICY
+                </a></div>
+                <div class="top_footer_text"><a href="../dasc/index.html">
+                    ・LEGALNOTICE
+                </a></div>
+            </div>
+            <div class="top_footer_box t">
+                <div class="top_footer_text"><a href="">
+                     <img src="../img/Instagram.png" class="topaboutimg" width="42" height="42" alt="インスタグラム">
+                </a></div>
+                <div class="top_footer_text"><a href="">
+                     <img src="../img/youtube-White.png" class="topaboutimg" width="42" height="42" alt="YouTube">
+                </a></div>
+            </div>  
+        </section>
+         <div class="copyright-area"> 
+             <p>©︎2025takaya</p>
+        </div>
+
+</body>
+
+</html>

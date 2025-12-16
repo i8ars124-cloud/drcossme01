@@ -1,0 +1,322 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+
+    <!--ビューポート-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Dr.COSSME</title>
+    <link href="css/reset.css" rel="stylesheet">
+    <link href="css/akane.css" rel="stylesheet"> 
+    <link href="css/header.css" rel="stylesheet">
+
+
+    <!--******文字設定********************************-->
+
+    <!--Poppins -->
+    <link rel="stylesheet" href="https://use.typekit.net/sds1obi.css">
+    
+    <!--************************************************-->
+
+
+    <!--jQuery本体-->
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="js/jquery-1.11.2.min.js"></script>
+    <script src="js/kirikae.js"></script>
+    
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+
+    <!--ready関数-->
+   <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    
+    <script>
+        $(function () {
+
+        });
+    </script>
+    <script>
+      $(document).on('ready', function() {
+  $(".regular_3").slick({
+    dots: true,
+    infinite: true, 
+    slidesToShow: 3,
+    slidesToScroll: 1, 
+    arrows: true   
+  });
+});
+    </script>
+    <script>
+    $(window).scroll(function (){
+	$('.fadein').each(function(){
+		var elemPos = $(this).offset().top,
+		scroll = $(window).scrollTop(),
+		windowHeight = $(window).height();
+
+			if (scroll > elemPos - windowHeight + 150){
+				$(this).addClass('scrollin');
+			}
+	});
+});
+</script>
+
+<script>
+$(function () {
+  $(".sp-menu-btn_01").click(function () {
+    $(this).toggleClass("active");
+
+    if ($(this).hasClass("active")) {
+      $(".header__navi_01").addClass("active");
+    } else {
+      $(".header__navi_01").removeClass("active");
+    }
+  });
+});
+
+//メニュー内を閉じておく
+$(function () {
+  $(".header__navi_01 a[href]").click(function () {
+    $(".header__navi_01").removeClass("active");
+    $(".sp-menu-btn_01").removeClass("active");
+  });
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  });
+  document.querySelectorAll('.slide-in-left, .slide-in-right, .slide-in-up, .slide-in-down, .slide-in-diagonal, .slide-in-delayed').forEach(el => observer.observe(el));
+});
+</script>
+
+</head>
+
+<body>
+    <div id="wrapper">
+
+<!--ハンバーガーメニュー（500未満-->
+ <div class="header-container_01">
+  <nav class="header__navi_01">
+    <ul>
+      <li><a href="index.html">TOP</a></li>
+      <li><a href="about/index.html">ABOUT</a></li>
+      <li><a href="product/index.html">PRODUCT</a></li>
+      <li><a href="topic/index.html">TOPIC</a></li>
+      <li><a href="store/index.html">STORE</a></li>
+    </ul>
+  </nav>
+  <!-- メニューボタン -->
+  <button class="sp-menu-btn_01">
+    <span class="line"></span>
+    <span class="line"></span>
+    <span class="line"></span>
+  </button>
+</div>
+
+        <section class="top">
+            <div class="top_box">
+
+                 <!-- グローバルナビ -->
+                    <div class="top_gn">
+                        <img src="img/rogo.png" width="70" height="70">
+                        <a href="about/index.html">
+                            <div class="top_button">
+                                <h2 class="top_gn_h2">ABOUT</h2>
+                            </div>
+                        </a>
+                        <a href="product/index.html">
+                            <div class="top_button">
+                                <h2 class="top_gn_h2">PRODUCT</h2>
+                            </div>
+                        </a>
+                        <a href="topic/index.html">
+                            <div class="top_button">
+                                <h2 class="top_gn_h2">TOPIC</h2>
+                            </div>
+                        </a>
+                        <a href="store/index.html">
+                            <div class="top_button">
+                                <h2 class="top_gn_h2">STORE</h2>
+                            </div>
+                        </a>
+                    </div>
+                <!-- 動画 -->
+                <video class="top_on_video" src="img/top_video.mp4" autoplay loop muted playsinline>
+                </video>
+            </div>
+        </section>
+ <!--about-->     
+        <div class="slide-in-left">
+        <section class="top_line">
+            <div class="top_line1">               
+                <p>ABOUT</p> 
+            </div>
+        </section>
+        </div>
+
+        <section class="top_about">      
+        <div class="fadein fadein-bottom">
+            <div class="top_about_img">
+                 <div class="top_about_img_box">
+                    <img src="img/top_about.png" class="topaboutimg" width="630" height="380" alt="スキンケア">
+                </div>
+                <div class="top_about_text">
+                    <h2>ゆらぎがちな肌へ、そっと寄り添う。<br>デリケートな肌のための選択肢。</h2>
+                    <p>毎日使いたい*こだわり処方 。<br>あなたの肌と心地よさを考えるスキンケア。<br>*素肌へのやさしさを徹底追求。敏感肌パッチテスト済<br>（*全ての方に刺激が起きないわけではありません）
+                    </p>
+                    <div class="top_about_next">
+                    <a href="about/index.html">
+                        <p>詳しく見る</p>
+                    </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+<!--product-->
+        <div class="slide-in-right">
+        <section class="top_line s">
+            <div class="top_line1">               
+                <p>PRODUCT</p> 
+            </div>
+        </section>
+        </div>
+
+        <section class="top_product">
+            <div class="fadein fadein-bottom">
+            <div class="top_product_box">
+            <div class="sliderArea">
+                <div class="regular_3 slider">
+                <div> <a href="product/index.html#c_c_item"><img src="img/top_biyoueki.png" width="350" height="440"  alt="美容液"></a></div>
+                <div> <a href="product/index.html#d_c_item"><img src="img/top_cream.png" width="350" height="440"  alt="クリーム"></a></div>
+                <div> <a href="product/index.html#f_c_item"><img src="img/top_senngann.png" width="350" height="440"  alt="洗顔"></a></div>
+                <div> <a href="product/index.html#c_c_item"><img src="img/top_biyoueki.png" width="350" height="440"  alt="美容液"></a></div>
+                <div> <a href="product/index.html#d_c_item"><img src="img/top_cream.png" width="350" height="440"  alt="クリーム"></a></div>
+                <div> <a href="product/index.html#f_c_item"><img src="img/top_senngann.png" width="350" height="440"  alt="洗顔"></a></div>
+                </div>
+            </div>
+            </div>
+            </div>
+        </section>
+<!--topics-->
+        <div class="slide-in-left">
+        <section class="top_line">
+            <div class="top_line1">               
+                <p>TOPIC</p> 
+            </div>
+        </section>
+        </div>
+
+        <section class="top_topic">
+        <div class="fadein fadein-bottom">
+        <div class="top_topic_text">
+            <div class="topic_item"> 
+                <a href="topic/index.html">
+                <p class="date">2025/12/01</p>
+                <p class="content">新商品が発売となります。</p>
+                </a>
+            </div>
+            <div class="topic_item">
+                <a href="topic/index.html">
+                <p class="date">2025/12/01</p>
+                <p class="content">雑誌に掲載されました。</p>
+                </a>
+            </div>
+            <div class="topic_item">
+                <a href="topic/index.html">
+                <p class="date">2025/12/01</p>
+                <p class="content">雑誌に掲載されました。</p>
+                </a>
+            </div>
+        </div>
+        </div>
+        </section>
+<!--store-->
+        <div class="slide-in-right">
+        <section class="top_line s">
+            <div class="top_line1">               
+                <p>STORE</p> 
+            </div>
+        </section>
+        </div>
+
+        <section class="top_about">
+            <div class="fadein fadein-bottom">
+            <div class="top_about_img">
+                <div class="top_about_img_box">
+                    <img src="img/top_store.png" class="topaboutimg" width="630" height="380" alt="お店の外観">
+                </div>
+                <div class="top_about_text">
+                    <h2>Dr. COSSME</h2>
+                    <p>専門スタッフによるカウンセリング、<br>全てのホームケア製品のタッチアップが可能です<br>製品を実際にお試しいただき、その場でご購入いただけます。
+                    </p>
+                    <div class="top_about_next">
+                    <a href="about/index.html">
+                    <p>詳しく見る</p>
+                    </a>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+<!--footer-->
+        <section class="top_footer">
+            <div class="top_footer_top_box"></div>
+            <div class="top_footer_box">
+                <div class="top_footer_rogo"><img src="img/rogo.png"  width="400" height="190" alt="ロゴ" >
+                </div>
+            </div>
+            <div class="top_footer_box">
+                <div class="top_footer_text"><a href="about/index.html">
+                    ・ABOUT
+                </a></div>
+                <div class="top_footer_text"><a href="item/index.html">
+                    ・ITEM
+                </a></div>
+                <div class="top_footer_text"><a href="topic/index.html">
+                    ・TOPIC
+                </a></div>
+                <div class="top_footer_text"><a href="store/index.html">
+                    ・STORE
+                </a></div>
+            </div>
+            <div class="top_footer_box s">
+                <div class="top_footer_text"><a href="information/index.html">
+                    ・INFORMATION
+                </a></div>
+                <div class="top_footer_text"><a href="privacy-policy/index.html">
+                    ・PRIVACYPOLICY
+                </a></div>
+                <div class="top_footer_text"><a href="dasc/index.html">
+                    ・LEGALNOTICE
+                </a></div>
+            </div>
+            <div class="top_footter_box t">
+                <div class="top_footer_text"><a href="">
+                     <img src="img/Instagram.png" class="topaboutimg" width="42" height="42" alt="インスタグラム">
+                </a></div>
+                <div class="top_footer_text"><a href="">
+                     <img src="img/youtube-White.png" class="topaboutimg" width="42" height="42" alt="YouTube">
+                </a></div>
+            </div>
+        </div>
+        </section>
+
+    </div>
+        <div class="copyright-area"> 
+             <p>©︎2025takaya</p>
+        </div>
+    </div>
+</body>
+
+</html>
